@@ -49,5 +49,5 @@ A landing page with a booking form, and the workflow behind it: a request comes 
 Write to me with a task, even a small one.
 
 - Email: `kyderevyako@gmail.com`
-- Telegram: `https://t.me/alwyswnnasleep`
+- Telegram: `@alwyswnnasleep`
 - Reply time: `within a day`
