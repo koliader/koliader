@@ -5,8 +5,8 @@
 </p>
 
 <p align="center">
-  <a href="mailto:<ВАША_ПОЧТА>">Email</a> ·
-  <a href="https://t.me/<ВАШ_TELEGRAM>">Telegram</a>
+  <a href="mailto:kyderevyako@gmail.com">Email</a> ·
+  <a href="https://t.me/@alwyswnnasleep">Telegram</a>
 </p>
 
 ---
