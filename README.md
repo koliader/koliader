@@ -34,15 +34,11 @@ A landing page with a booking form, and the workflow behind it: a request comes 
 
 ## Selected work
 
-<!-- Раскомментировать и поправить ссылки, когда репозитории станут публичными. -->
-
-<!--
 | Project | What it is |
 |---|---|
 | [booking-api](https://github.com/koliader/booking-api) | REST API for appointment booking in Go: PostgreSQL, sqlc, JWT, tests, docker compose, OpenAPI. |
-| [salon-demo](https://github.com/koliader/salon-demo) | Salon landing page. The form feeds the booking API. Live demo. |
+| [salon-demo](https://github.com/koliader/salon-demo) | Salon landing page with a booking form built for booking-api. [View the site](https://koliader.github.io/salon-demo/). |
 | [tellmi](https://github.com/koliader/tellmi) | Social platform as Go microservices: gRPC, RabbitMQ, Redis, OpenTelemetry, Kubernetes, load tests. |
--->
 
 ## Contact
 
