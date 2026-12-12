@@ -5,8 +5,8 @@
 </p>
 
 <p align="center">
-  <a href="mailto:kyderevyako@gmail.com">Email</a> ·
-  <a href="https://t.me/@alwyswnnasleep">Telegram</a>
+  <a href="mailto:kyderevyanko@gmail.com">Email</a> ·
+  <a href="https://t.me/alwyswnnasleep">Telegram</a>
 </p>
 
 ---
@@ -48,6 +48,6 @@ A landing page with a booking form, and the workflow behind it: a request comes 
 
 Write to me with a task, even a small one.
 
-- Email: `kyderevyako@gmail.com`
-- Telegram: `@alwyswnnasleep`
+- Email: `kyderevyanko@gmail.com`
+- Telegram: `https://t.me/alwyswnnasleep`
 - Reply time: `within a day`
