@@ -31,7 +31,7 @@
 How the last three fit together:
 
 ```mermaid
-flowchart LR
+flowchart TD
     site["salon-demo<br/>booking form"] --> api["booking-api<br/>Go + PostgreSQL"]
     api -->|signed webhook| flow["lead-flow<br/>n8n"]
     flow --> sheet["Google Sheets"]
