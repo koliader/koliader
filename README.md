@@ -16,15 +16,20 @@
 
 **Full-stack developer · [Abroads](https://abroads.biz/en)** · Jul 2023 – Apr 2025 · paid, remote
 
-- Built the backend and frontend from scratch as the only developer (NestJS, Next.js, TypeScript).
-- Rewrote the backend from NestJS to a Go REST API on my own (Gin, PostgreSQL, sqlc, JWT, Swagger).
+- Built the platform as its main backend developer, plus the frontend (NestJS, Next.js, TypeScript).
+- Rewrote the backend from NestJS to a Go REST API (Gin, PostgreSQL, sqlc, JWT, Swagger).
+
+**Tech lead, full-stack · [newl](https://newl-security.space)** · Nov – Dec 2026 · team of 5
+
+- Led the team from a hackathon idea (LiberHack 2026) to a live website privacy scanner.
+- Merged 114 pull requests in three weeks: most of the Next.js frontend and Go backend, plus request tracing and monitoring.
 
 ## Selected work
 
 | Project | What it is |
 |---|---|
 | [tellmi](https://github.com/koliader/tellmi) | Blogging platform on Go microservices: REST gateway, gRPC, RabbitMQ with an outbox, Redis, OpenTelemetry, Kubernetes manifests, k6 load tests, CI. Next.js client. |
-| [booking-api](https://github.com/koliader/booking-api) | Appointment booking REST API in Go. A PostgreSQL exclusion constraint makes double booking impossible. Tests, CI, OpenAPI. |
+| [booking-api](https://github.com/koliader/booking-api) | Appointment booking REST API in Go. Two clients can't book the same slot, even at the same moment: PostgreSQL rejects the overlap. Tests, CI, OpenAPI. |
 | [lead-flow](https://github.com/koliader/lead-flow) | n8n workflow for booking-api: each booking becomes a Google Sheets row and a Telegram message, with an AI draft reply to the client's comment. |
 | [salon-demo](https://github.com/koliader/salon-demo) | Landing page with online booking for a fictional salon, built with Astro. [View the site](https://koliader.github.io/salon-demo/). |
 
@@ -38,9 +43,8 @@ flowchart TD
     flow --> tg["Telegram"]
 ```
 
-## Teamwork and open source
+## Open source
 
-- **Tech lead of a team of five at LiberHack 2026** (a website privacy scanner): set the goal, assigned the tasks, built the Next.js frontend and most of the Go backend.
 - **[Pull request to StaysUp/agentbus](https://github.com/StaysUp/agentbus/pull/569):** hide Slack app-level tokens in error text.
 
 ## Stack
